@@ -29,7 +29,7 @@ if nime=="2":
         if age<24:
             foghelisans1=2
             foghelisan2=int(foghelisans1-(age-22))
-            print(f"{foghelisan2} mande ba gereftan madrake foghelisans")
+            print(f"{foghelisan2} sal mande ba gereftan madrake foghelisans")
             print(f"motavaled sale {motavaled}")
     if age==24:
         print("dar hale gereftane madrake foghelisans")
@@ -61,7 +61,7 @@ if nime=="1":
         if age<23:
             foghelisans1=2
             foghelisan2=int(foghelisans1-(age-21))
-            print(f"{foghelisan2} mande ba gereftan madrake foghelisans")
+            print(f"{foghelisan2} sal mande ba gereftan madrake foghelisans")
             print(f"motavaled sale {motavaled}")
     if age==23:
         print("dar hale gereftane madrake foghelisans")
