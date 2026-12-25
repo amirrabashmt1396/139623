@@ -66,7 +66,7 @@ def bmw():
 while True:
     print("mersedes benz logo=1")
     print("bmw logo=2")
-    user=int(input("select logo (1 or 2)"))
+    user=int(input("select logo (1 or 2):"))
     if user==1:
         benz()
     if user==2:
