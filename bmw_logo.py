@@ -49,7 +49,7 @@ def bmw():
     left(-100)
     forward(50)
 
-for i in range(10000000000000000):
+while True:
     password=139623
     user_password=int(input("what is password:"))
     if password==user_password:
